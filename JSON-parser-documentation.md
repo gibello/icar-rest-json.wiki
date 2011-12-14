@@ -61,7 +61,9 @@ The following code accepts JSON strings that contain name/address information, o
         public static void main(String args[]) throws Exception {
             JsonParser parser = new JsonParser();
             NameAddressHandler handler = new NameAddressHandler();
-            String json = (args.length > 0 ? args[0] : "{ name: \"Oscar Wilde\", address: { city: \"London\", country: \"UK\" }}" );
+            String json = (args.length > 0
+              ? args[0]
+              : "{ name: \"Oscar Wilde\", address: { city: \"London\", country: \"UK\" }}" );
             parser.parse(new ByteArrayInputStream(json.getBytes()), handler);
             System.out.println(handler.getResult());
         }
