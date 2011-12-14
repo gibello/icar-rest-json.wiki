@@ -42,34 +42,32 @@ Example:
 
 Then, the extended class is registered in the ResourceRegistry : it may be done by extending the cades.icar.rest.servlet.SimpleRestServlet class and overloading the initRestResources(ResourceRegistry registry) method (see below):
 
-_package cades.icar.rest.sample;_
+    package cades.icar.rest.sample;
 
-_import cades.icar.rest.resource.ResourceRegistry;_
-_import cades.icar.rest.servlet.SimpleRestServlet;_
+    import cades.icar.rest.resource.ResourceRegistry;
+    import cades.icar.rest.servlet.SimpleRestServlet;
 
-_/**_
- _* Servlet implementation class DemoRestServlet_
- _*/_
-_public class DemoRestServlet extends SimpleRestServlet {_
-	_private static final long serialVersionUID = 1L;_
+    /**
+     * Servlet implementation class DemoRestServlet
+     */
+    public class DemoRestServlet extends SimpleRestServlet {
+      private static final long serialVersionUID = 1L;
 
-	_@Override_
-	_public void initRestResources(ResourceRegistry registry) {_
-		_// Provide resource handler for "/demo/greetings"_
-		_registry.registerResource("demo",_
-			_new DisplayNameResource("greetings"));_
-	_}_
-_}_
+      @Override
+      public void initRestResources(ResourceRegistry registry) {
+        // Provide resource handler for "/demo/greetings"
+        registry.registerResource("demo",
+            new DisplayNameResource("greetings"));
+      }
+    }
 
 The so-overloaded servlet may then be declared in WEB-INF/web.xml, as for any webapp, for example as follows:
 
-_  <servlet>_
-    _<description></description>_
-    _<display-name>DemoRestServlet</display-name>_
-    _<servlet-name>DemoRestServlet</servlet-name>_
-    _<servlet-class>cades.icar.rest.sample.DemoRestServlet</servlet-class>_
-  _</servlet>_
-  _<servlet-mapping>_
-    _<servlet-name>DemoRestServlet</servlet-name>_
-    _<url-pattern>/*</url-pattern>_
-  _</servlet-mapping>_
+   <servlet>
+     <servlet-name>DemoRestServlet</servlet-name>
+     <servlet-class>cades.icar.rest.sample.DemoRestServlet</servlet-class>
+   </servlet>
+   <servlet-mapping>
+     <servlet-name>DemoRestServlet</servlet-name>
+     <url-pattern>/*</url-pattern>
+   </servlet-mapping>
