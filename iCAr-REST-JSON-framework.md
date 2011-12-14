@@ -24,4 +24,10 @@ More details: [see developer documentation](REST-Documentation)
 
 ## JSON quick start
 
-... To be continued ...
+The framework provides a (quite basic) JSON parser, that works in "push" mode (like SAX for XML).
+Package: cades.icar.rest.json.
+
+The developer may extend the cades.icar.rest.json.DefaultHandler class, to receive parsing events (eg. the startObject() method will be invoked at the beginning of a JSON object, the key(String key) and simpleValue(String val) methods upon each occurrence of a "name/simple value" pair, etc...)
+
+The DefaultHandler class implements all parsing methods, but does nothing: you just have to override methods that correspond to parsing events you wish to intercept.
+
