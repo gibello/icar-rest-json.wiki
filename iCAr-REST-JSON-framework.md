@@ -20,6 +20,8 @@ Then have a look at the rest.sample package. There is a servlet that registers 2
 
 Then, the servlet is declared in WEB-INF/web.xml (with url-pattern set to "/demo/*"), and that's all.
 
+More details: [see developer documentation](test)
+
 ## JSON quick start
 
 ... To be continued ...
