@@ -1,1 +1,0 @@
-Welcome to the icar-rest-json wiki!
