@@ -1,10 +1,11 @@
 Based on java servlets. Packages : cades.icar.rest.servlet and cades.icar.rest.resource.
 
-The developer extends the cades.icar.rest.resource.RestResource class, that includes the following methods (corresponding to HTTP methods commonly used by REST) :
-	String onGet(String operation, RequestContext ctx)
-	String onPost(String operation, RequestContext ctx)
-	String onPut(String operation, RequestContext ctx)
-	String onDelete(String operation, RequestContext ctx)
+The developer extends the cades.icar.rest.resource.RestResource class, that includes the following methods (corresponding to HTTP methods commonly used by REST):
+
+* String onGet(String operation, RequestContext ctx)
+* String onPost(String operation, RequestContext ctx)
+* String onPut(String operation, RequestContext ctx)
+* String onDelete(String operation, RequestContext ctx)
 
 Example:
 
