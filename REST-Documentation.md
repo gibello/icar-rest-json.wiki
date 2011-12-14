@@ -63,11 +63,11 @@ Then, the extended class is registered in the ResourceRegistry : it may be done 
 
 The so-overloaded servlet may then be declared in WEB-INF/web.xml, as for any webapp, for example as follows:
 
-   <servlet>
-     <servlet-name>DemoRestServlet</servlet-name>
-     <servlet-class>cades.icar.rest.sample.DemoRestServlet</servlet-class>
-   </servlet>
-   <servlet-mapping>
-     <servlet-name>DemoRestServlet</servlet-name>
-     <url-pattern>/*</url-pattern>
-   </servlet-mapping>
+    <servlet>
+      <servlet-name>DemoRestServlet</servlet-name>
+      <servlet-class>cades.icar.rest.sample.DemoRestServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+      <servlet-name>DemoRestServlet</servlet-name>
+      <url-pattern>/*</url-pattern>
+    </servlet-mapping>
