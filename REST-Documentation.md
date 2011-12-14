@@ -9,36 +9,36 @@ The developer extends the cades.icar.rest.resource.RestResource class, that incl
 
 Example:
 
-_package cades.icar.rest.sample;_
+    package cades.icar.rest.sample;
 
-_import cades.icar.rest.resource.RestResource;_
-_import cades.icar.rest.servlet.RequestContext;_
+    import cades.icar.rest.resource.RestResource;
+    import cades.icar.rest.servlet.RequestContext;
 
-_public class DisplayNameResource extends RestResource {_
+    public class DisplayNameResource extends RestResource {
 
-	_public DisplayNameResource(String name) {_
-		_super(name);_
-		_setContentType("text/html");_
-	_}_
+	public DisplayNameResource(String name) {
+		super(name);
+		setContentType("text/html");
+	}
 
-	_/**_
-	 _* HTTP GET method_
-	 _* URL may end with /<name> or provide HTTP parameter name=<name>_
-	 _*/_
-	_@Override_
-	_public String onGet(String operation, RequestContext ctx) {_
-		_String name = ctx.getServletRequest().getParameter("name");_
-		_if(name == null) name = operation;_
-		_return (name != null && name.length()>=1_
-			_? "Hello, " + name_
-			_: "What's your name ?");_
-	_}_
+	/**
+	 * HTTP GET method
+	 * URL may end with /<name> or provide HTTP parameter name=<name>
+	 */
+	@Override
+	public String onGet(String operation, RequestContext ctx) {
+		String name = ctx.getServletRequest().getParameter("name");
+		if(name == null) name = operation;
+		return (name != null && name.length()>=1
+			? "Hello, " + name
+			: "What's your name ?");
+	}
 
-	_@Override_
-	_public String onPost(String operation, RequestContext ctx) {_
-		_return onGet(operation, ctx);_
-	_}_
-_}_
+	@Override
+	public String onPost(String operation, RequestContext ctx) {
+		return onGet(operation, ctx);
+	}
+    }
 
 Then, the extended class is registered in the ResourceRegistry : it may be done by extending the cades.icar.rest.servlet.SimpleRestServlet class and overloading the initRestResources(ResourceRegistry registry) method (see below):
 
