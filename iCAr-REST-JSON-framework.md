@@ -33,3 +33,8 @@ The DefaultHandler class implements all parsing methods, but does nothing: you j
 
 More details: [see developer documentation](JSON-parser-documentation)
 
+## Credits
+
+This framework was first developed in 2011 for the needs of the CADES project
+(a software suite for design and optimization of physical systems), on behalf of [PetalsLink (EBM Websourcing)](http://www.petalslink.com) company.
+It was financed by public funding from a french research project (ANR Siminthec).
