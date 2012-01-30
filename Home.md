@@ -20,7 +20,7 @@ Then have a look at the rest.sample package. There is a servlet that registers 2
 
 Then, the servlet is declared in WEB-INF/web.xml (with url-pattern set to "/demo/*"), and that's all.
 
-More details: [see developer documentation](wiki/REST-Documentation)
+More details: [see developer documentation](REST-Documentation)
 
 ## JSON quick start
 
@@ -31,7 +31,7 @@ The developer may extend the cades.icar.rest.json.DefaultHandler class, to recei
 
 The DefaultHandler class implements all parsing methods, but does nothing: you just have to override methods that correspond to parsing events you wish to intercept.
 
-More details: [see developer documentation](wiki/JSON-parser-documentation)
+More details: [see developer documentation](JSON-parser-documentation)
 
 ## Credits
 
