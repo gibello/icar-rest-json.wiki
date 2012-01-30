@@ -31,7 +31,7 @@ The developer may extend the cades.icar.rest.json.DefaultHandler class, to recei
 
 The DefaultHandler class implements all parsing methods, but does nothing: you just have to override methods that correspond to parsing events you wish to intercept.
 
-More details: [see developer documentation](wiki/JSON-parser-documentation)
+More details: [see developer documentation](/gibello/icar-rest-json/wiki/JSON-parser-documentation)
 
 ## Credits
 
